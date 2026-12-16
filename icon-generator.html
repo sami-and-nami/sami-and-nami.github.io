@@ -1,0 +1,16 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Sami and Nami Studio icon generator</title>
+<canvas id="c" width="1024" height="1024" style="width:512px;height:512px"></canvas>
+<p><a id="d" download="favicon.png">Download favicon.png</a></p>
+<script>
+const x=document.getElementById('c').getContext('2d');
+x.fillStyle='#111111';x.fillRect(0,0,1024,1024);
+x.fillStyle='#25F4EE';x.beginPath();x.arc(300,310,205,0,7);x.fill();
+x.fillStyle='#FE2C55';x.beginPath();x.arc(724,310,205,0,7);x.fill();
+x.fillStyle='#ffffff';x.textAlign='center';
+x.font='900 330px Arial, sans-serif';x.fillText('S&N',512,570);
+x.font='700 78px Arial, sans-serif';x.fillText('SAMI AND NAMI',512,770);
+x.font='700 78px Arial, sans-serif';x.fillText('STUDIO',512,880);
+document.getElementById('d').href=document.getElementById('c').toDataURL('image/png');
+</script>
